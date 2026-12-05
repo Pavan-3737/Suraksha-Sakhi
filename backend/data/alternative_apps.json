@@ -1,0 +1,63 @@
+
+[
+  {
+    "name": "Signal",
+    "category": "Messaging",
+    "platform": "Android, iOS, Desktop",
+    "transparency_score": 90,
+    "privacy_highlights": [
+      "End-to-end encrypted conversations",
+      "Open-source application",
+      "Privacy-focused communication"
+    ],
+    "source": "Signal official privacy information"
+  },
+  {
+    "name": "Proton Mail",
+    "category": "Email",
+    "platform": "Android, iOS, Web",
+    "transparency_score": 88,
+    "privacy_highlights": [
+      "Privacy-focused email service",
+      "Encryption features",
+      "Published privacy documentation"
+    ],
+    "source": "Proton official privacy information"
+  },
+  {
+    "name": "Firefox",
+    "category": "Browser",
+    "platform": "Android, iOS, Desktop",
+    "transparency_score": 85,
+    "privacy_highlights": [
+      "Tracking protection features",
+      "Privacy controls",
+      "Published privacy documentation"
+    ],
+    "source": "Mozilla official privacy information"
+  },
+  {
+    "name": "DuckDuckGo Browser",
+    "category": "Browser",
+    "platform": "Android, iOS, Desktop",
+    "transparency_score": 84,
+    "privacy_highlights": [
+      "Tracker blocking features",
+      "Privacy-focused browsing",
+      "Published privacy documentation"
+    ],
+    "source": "DuckDuckGo official privacy information"
+  },
+  {
+    "name": "Proton Drive",
+    "category": "Cloud Storage",
+    "platform": "Android, iOS, Web",
+    "transparency_score": 86,
+    "privacy_highlights": [
+      "End-to-end encryption features",
+      "Privacy-focused file storage",
+      "Published privacy documentation"
+    ],
+    "source": "Proton official privacy information"
+  }
+]
